@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swegames</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="site-title">Swegames</h1>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <a href="#logik">Logik</a>
+      <a href="#larande">Lärande</a>
+      <a href="#klader">Kläder</a>
+      <a href="login.html">Logga in</a>
+    </nav>
+    <div class="search">
+      <label for="search">Sök spel</label>
+      <input id="search" type="search" placeholder="Sök spel" aria-describedby="search-info" disabled>
+      <small id="search-info">Sökning kommer senare.</small>
+    </div>
+  </header>
+
+  <main class="home">
+    <div class="categories">
+      <section id="logik" class="category" aria-labelledby="logik-title">
+        <h2 id="logik-title">Logik</h2>
+        <div class="game-list">
+          <a class="game-card" href="fyra-i-rad.html" aria-describedby="info-fyra">
+            <h3>Fyra i rad</h3>
+            <p class="game-info" id="info-fyra" hidden>Turas om att släppa brickor. Först med fyra i rad vinner.</p>
+          </a>
+          <a class="game-card" href="memory.html" aria-describedby="info-memory">
+            <h3>Memory</h3>
+            <p class="game-info" id="info-memory" hidden>Vänd två kort åt gången och hitta alla åtta par.</p>
+          </a>
+          <a class="game-card" href="gissa-numret.html" aria-describedby="info-gissa">
+            <h3>Gissa numret</h3>
+            <p class="game-info" id="info-gissa" hidden>Hitta det hemliga numret mellan 1 och 100.</p>
+          </a>
+          <article class="game-card coming-soon">
+            <h3>Schack</h3>
+            <p class="game-status">Kommer snart</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="larande" class="category" aria-labelledby="larande-title">
+        <h2 id="larande-title">Lärande</h2>
+        <div class="game-list">
+          <a class="game-card" href="mattequiz.html" aria-describedby="info-matte">
+            <h3>Mattequiz</h3>
+            <p class="game-info" id="info-matte" hidden>Svara på tio frågor med plus, minus och gånger.</p>
+          </a>
+          <article class="game-card coming-soon">
+            <h3>Ordförråd-quiz</h3>
+            <p class="game-status">Kommer snart</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="klader" class="category" aria-labelledby="klader-title">
+        <h2 id="klader-title">Kläder</h2>
+        <div class="game-list">
+          <article class="game-card coming-soon">
+            <h3>Dress to Impress</h3>
+            <p class="game-status">Kommer snart</p>
+          </article>
+          <article class="game-card coming-soon">
+            <h3>Fashion Show</h3>
+            <p class="game-status">Kommer snart</p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <aside class="leaderboard" aria-labelledby="leaderboard-title">
+      <h2 id="leaderboard-title">Topplista</h2>
+      <p>Exempelpoäng</p>
+      <ol>
+        <li>Noor – 120 poäng</li>
+        <li>Sam – 95 poäng</li>
+        <li>Alex – 80 poäng</li>
+      </ol>
+    </aside>
+  </main>
+
+  <script src="home.js"></script>
+</body>
+</html>

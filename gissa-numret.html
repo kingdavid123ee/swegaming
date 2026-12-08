@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gissa numret | Swegames</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Swegames</a>
+    <a href="index.html#logik">Tillbaka till spelen</a>
+  </header>
+  <main class="game-page">
+    <h1>Gissa numret</h1>
+    <p>Jag tänker på ett heltal mellan 1 och 100. Kan du gissa det?</p>
+    <form id="guess">
+      <label for="number">Din gissning</label>
+      <input id="number" type="number" min="1" max="100" step="1" required>
+      <button id="submit" type="submit">Gissa</button>
+    </form>
+    <p id="result" role="status"></p>
+    <p id="tries">Försök: 0</p>
+    <button id="restart" type="button">Ny omgång</button>
+  </main>
+  <script src="gissa-numret.js"></script>
+</body>
+</html>

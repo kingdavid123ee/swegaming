@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fyra i rad | Swegames</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Swegames</a>
+    <a href="index.html#logik">Tillbaka till spelen</a>
+  </header>
+  <main class="game-page">
+    <h1>Fyra i rad</h1>
+    <p>Spela två på samma skärm. Välj en kolumn och försök få fyra brickor i rad.</p>
+    <p id="status" role="status"></p>
+    <table id="board" class="game-board" aria-label="Spelbräde för Fyra i rad">
+      <thead><tr id="columns"></tr></thead>
+      <tbody id="grid"></tbody>
+    </table>
+    <p><button id="restart" type="button">Ny omgång</button></p>
+  </main>
+  <script src="fyra-i-rad.js"></script>
+</body>
+</html>

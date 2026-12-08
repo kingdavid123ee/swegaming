@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logga in | Swegames</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Swegames</a>
+  </header>
+  <main class="account-page">
+    <h1>Logga in på Swegames</h1>
+    <p>Testa med användarnamnet <strong>spelare</strong> och lösenordet <strong>arcade123</strong>.</p>
+
+    <form id="login">
+      <label for="username">Användarnamn</label><br>
+      <input type="text" id="username" autocomplete="username" required>
+      <br><br>
+
+      <label for="password">Lösenord</label><br>
+      <input type="password" id="password" autocomplete="current-password" required>
+      <br><br>
+
+      <button type="submit">Logga in</button>
+    </form>
+
+    <p id="message" role="status"></p>
+    <p><a href="register.html">Ny spelare? Registrera dig här</a></p>
+
+
+    <p><a href="index.html">Tillbaka till startsidan</a></p>
+  </main>
+
+  <script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mattequiz | Swegames</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Swegames</a>
+    <a href="index.html#larande">Tillbaka till spelen</a>
+  </header>
+  <main class="game-page">
+    <h1>Mattequiz</h1>
+    <p>Testa dig själv med 10 frågor. Först kommer plus, sedan minus och till sist gånger.</p>
+
+    <form id="quiz">
+      <label id="question" for="answer"></label><br>
+      <input id="answer" type="number" step="1" required>
+      <button type="submit">Kolla svaret</button>
+    </form>
+
+    <p id="feedback" role="status"></p>
+    <button id="restart" type="button" hidden>Spela igen</button>
+  </main>
+
+  <script src="mattequiz.js"></script>
+</body>
+</html>

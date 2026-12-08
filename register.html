@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registrera dig | Swegames</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Swegames</a>
+  </header>
+  <main class="account-page">
+    <h1>Registrera dig för Swegames</h1>
+    <p>Välj ett demolösenord som du inte använder någon annanstans. Kontot sparas i den här webbläsaren.</p>
+
+    <form id="register">
+      <label for="new-username">Användarnamn</label><br>
+      <input type="text" id="new-username" autocomplete="username" maxlength="24" required>
+      <br><br>
+
+      <label for="new-password">Demolösenord</label><br>
+      <input type="password" id="new-password" autocomplete="new-password" minlength="6" required>
+      <br><br>
+
+      <label for="favorite">Favoritspel</label><br>
+      <select id="favorite">
+        <option value="">Välj ett spel</option>
+        <option>Fyra i rad</option>
+        <option>Memory</option>
+        <option>Mattequiz</option>
+        <option>Gissa numret</option>
+      </select>
+      <br><br>
+
+      <button type="submit">Registrera</button>
+      <button type="reset">Rensa</button>
+    </form>
+
+    <p id="register-message" role="status"></p>
+    <p><a href="login.html">Gå till inloggning</a></p>
+    <p><a href="index.html">Tillbaka till startsidan</a></p>
+  </main>
+  <script src="login.js"></script>
+</body>
+</html>
